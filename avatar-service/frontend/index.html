@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D Avatar Lip-Sync Animation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎭 3D Avatar Lip-Sync Animation</h1>
+            <p>Enter text to see your avatar speak with realistic lip movements</p>
+        </header>
+
+        <div class="content-wrapper">
+            <div class="input-section card">
+                <h2>Input Text</h2>
+                <textarea 
+                    id="textInput" 
+                    placeholder="Enter text here to animate... (e.g., 'Hello world, how are you today?')"
+                    rows="5"
+                ></textarea>
+                
+                <button id="animateBtn" class="btn btn-primary">
+                    <span class="btn-text">Animate Avatar</span>
+                </button>
+                
+                <div id="errorMessage" class="error-message"></div>
+                <div id="loadingSpinner" class="spinner"></div>
+            </div>
+
+            <div class="avatar-section card">
+                <h2>3D Avatar</h2>
+                <div id="canvasContainer"></div>
+                
+                <div id="controls" class="controls hidden">
+                    <button id="playBtn" class="btn btn-control">▶ Play</button>
+                    <button id="pauseBtn" class="btn btn-control">⏸ Pause</button>
+                    <button id="resetBtn" class="btn btn-control">⏹ Reset</button>
+                </div>
+                
+                <div id="animationInfo" class="animation-info hidden">
+                    <p>Duration: <span id="durationText">0.0</span>s</p>
+                    <p>Status: <span id="statusText">Ready</span></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
